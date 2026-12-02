@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación de Honor | Licda. Mara Marroquín - Cinta Negra 2do Dan</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (Títulos ceremoniales), Lora (Carta emotiva), Plus Jakarta Sans (UI moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FFFDF2',
+                        cream: '#FEF9C3',
+                        forest: {
+                            DEFAULT: '#064E3B',
+                            dark: '#022C22',
+                            medium: '#047857',
+                            light: '#D1FAE5'
+                        },
+                        sun: {
+                            DEFAULT: '#EAB308',
+                            bright: '#FACC15',
+                            gold: '#F59E0B',
+                            light: '#FEF08A',
+                            soft: '#FFFBEB'
+                        },
+                        belt: '#18181B'
+                    },
+                    fontFamily: {
+                        cinzel: ['"Cinzel"', 'serif'],
+                        lora: ['"Lora"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gold-vibrant': 'linear-gradient(135deg, #FACC15 0%, #F59E0B 55%, #EAB308 100%)',
+                        'gold-ribbon': 'linear-gradient(135deg, #FEF08A 0%, #FACC15 50%, #F59E0B 100%)',
+                        'hero-luminoso': 'radial-gradient(circle at top center, #FEF08A 0%, #FEF9C3 42%, #FFFDF2 85%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos base con predominio amarillo dorado luminoso */
+        body {
+            background-color: #FFFDF2;
+            color: #064E3B;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Patrón sutil geométrico en amarillo oro y verde esmeralda tenue */
+        .dojo-pattern {
+            background-image: 
+                radial-gradient(rgba(234, 179, 8, 0.16) 1.4px, transparent 1.4px),
+                radial-gradient(rgba(6, 78, 59, 0.06) 1.2px, transparent 1.2px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+
+        /* Texto degradado verde esmeralda profundo */
+        .text-emerald-royal {
+            background: linear-gradient(135deg, #022C22 0%, #064E3B 55%, #047857 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .text-gold-metallic {
+            background: linear-gradient(135deg, #B45309 0%, #D97706 45%, #CA8A04 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        /* Cinta decorativa tricolor marcial: Amarillo Dorado predominante, Verde Esmeralda y Cinturón Negro 2do Dan */
+        .martial-ribbon-divider {
+            position: relative;
+            height: 24px;
+            background: linear-gradient(180deg, #FACC15 0%, #EAB308 100%);
+            border-top: 3px solid #064E3B;
+            border-bottom: 3px solid #064E3B;
+            box-shadow: 0 6px 18px rgba(234, 179, 8, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .black-belt-center {
+            height: 100%;
+            width: 240px;
+            max-width: 65%;
+            background: linear-gradient(180deg, #27272A 0%, #09090B 50%, #18181B 100%);
+            border-left: 2px solid #064E3B;
+            border-right: 2px solid #064E3B;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 22px;
+            gap: 6px;
+        }
+
+        .dan-stripe {
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(180deg, #FEF08A, #FACC15, #F59E0B);
+            box-shadow: 0 0 6px rgba(250, 204, 21, 0.8);
+        }
+
+        /* Animaciones suaves de aparición al hacer scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: all 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Cinta decorativa tricolor marcial: Verde Esmeralda, Amarillo Dorado y Cinturón Negro 2do Dan */
+        .martial-ribbon-divider {
+            position: relative;
+            height: 22px;
+            background: linear-gradient(180deg, #0B462B 0%, #062C1B 100%);
+            border-top: 3px solid #FACC15;
+            border-bottom: 3px solid #FACC15;
+            box-shadow: 0 6px 18px rgba(11, 70, 43, 0.18);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .black-belt-center {
+            height: 100%;
+            width: 240px;
+            max-width: 65%;
+            background: linear-gradient(180deg, #27272A 0%, #09090B 50%, #18181B 100%);
+            border-left: 2px solid #FACC15;
+            border-right: 2px solid #FACC15;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 22px;
+            gap: 6px;
+        }
+
+        .dan-stripe {
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(180deg, #FEF08A, #FACC15, #CA8A04);
+            box-shadow: 0 0 6px rgba(250, 204, 21, 0.7);
+        }
+
+        /* Optimización limpia para guardar/imprimir en PDF */
+        @media print {
+            body {
+                background-color: #FFFFFF !important;
+                color: #111827 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .text-emerald-royal, .text-gold-metallic {
+                background: none !important;
+                -webkit-text-fill-color: #0B462B !important;
+                color: #0B462B !important;
+            }
+            section, header {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="dojo-pattern antialiased selection:bg-forest selection:text-sun-bright">
+
+    <!-- Barra Superior Flotante en Amarillo Dorado Cálido -->
+    <nav class="no-print fixed top-0 left-0 right-0 z-40 bg-sun-soft/95 backdrop-blur-md border-b-2 border-sun-bright shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <span class="w-3.5 h-3.5 rounded-full bg-sun-bright border-2 border-forest"></span>
+                <span class="font-cinzel text-xs sm:text-sm font-extrabold tracking-[0.18em] text-forest uppercase">Invitación de Honor · 2do Dan</span>
+            </div>
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="#gratitud" class="hidden md:inline-block text-xs font-bold uppercase tracking-wider text-forest/85 hover:text-forest-medium transition px-2 py-1">Gratitud</a>
+                <a href="#historia" class="hidden sm:inline-block text-xs font-bold uppercase tracking-wider text-forest/85 hover:text-forest-medium transition px-2 py-1">Trayectoria</a>
+                <a href="#detalles" class="hidden sm:inline-block text-xs font-bold uppercase tracking-wider text-forest/85 hover:text-forest-medium transition px-2 py-1">Detalles</a>
+                <a href="#confirmar" class="text-xs font-bold uppercase tracking-wider bg-forest hover:bg-forest-medium text-sun-bright border border-sun-bright px-3.5 py-1.5 rounded-full transition duration-300 shadow-sm">
+                    Confirmar
+                </a>
+                <button onclick="window.print()" title="Guardar como PDF o Imprimir" class="text-xs text-forest bg-sun-light/70 hover:bg-sun-bright p-2 rounded-full border border-sun transition" aria-label="Imprimir o guardar PDF">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =====================================================================
+         1. PORTADA / ENCABEZADO CEREMONIAL CON PREDOMINIO AMARILLO DORADO
+    ====================================================================== -->
+    <header class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-4 bg-hero-luminoso overflow-hidden">
+        <!-- Marcos ornamentales en esquinas (Amarillo Dorado Vibrante y Verde Esmeralda) -->
+        <div class="absolute top-20 left-4 sm:left-10 w-16 h-16 sm:w-28 sm:h-28 border-t-4 border-l-4 border-sun-gold rounded-tl-2xl pointer-events-none">
+            <div class="w-3.5 h-3.5 bg-forest rounded-full m-2"></div>
+        </div>
+        <div class="absolute top-20 right-4 sm:right-10 w-16 h-16 sm:w-28 sm:h-28 border-t-4 border-r-4 border-sun-gold rounded-tr-2xl pointer-events-none">
+            <div class="w-3.5 h-3.5 bg-forest rounded-full m-2 ml-auto"></div>
+        </div>
+        <div class="absolute bottom-8 left-4 sm:left-10 w-16 h-16 sm:w-28 sm:h-28 border-b-4 border-l-4 border-forest rounded-bl-2xl pointer-events-none"></div>
+        <div class="absolute bottom-8 right-4 sm:right-10 w-16 h-16 sm:w-28 sm:h-28 border-b-4 border-r-4 border-forest rounded-br-2xl pointer-events-none"></div>
+
+        <!-- Resplandores decorativos cálidos en amarillo oro -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-sun-bright/35 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-sun-gold/25 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-3xl mx-auto text-center z-10">
+            <!-- Emblema Marcial con Laureles Verdes y Dorados + Cinturón Negro 2do Dan -->
+            <div class="mx-auto mb-6 w-32 h-28 sm:w-36 sm:h-32 relative flex items-center justify-center">
+                <svg viewBox="0 0 160 130" class="w-full h-full drop-shadow-md" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Rama de Laurel Izquierda -->
+                    <path d="M44 106C25 92 18 68 24 44C28 29 38 19 48 14" stroke="#064E3B" stroke-width="2.5" stroke-linecap="round"/>
+                    <ellipse cx="26" cy="88" rx="7" ry="3.5" transform="rotate(-35 26 88)" fill="#047857"/>
+                    <ellipse cx="20" cy="70" rx="7.5" ry="3.5" transform="rotate(-15 20 70)" fill="#F59E0B"/>
+                    <ellipse cx="22" cy="51" rx="7.5" ry="3.5" transform="rotate(10 22 51)" fill="#047857"/>
+                    <ellipse cx="30" cy="33" rx="7" ry="3.5" transform="rotate(32 30 33)" fill="#F59E0B"/>
+                    <ellipse cx="42" cy="20" rx="6.5" ry="3.2" transform="rotate(50 42 20)" fill="#047857"/>
+
+                    <!-- Rama de Laurel Derecha -->
+                    <path d="M116 106C135 92 142 68 136 44C132 29 122 19 112 14" stroke="#064E3B" stroke-width="2.5" stroke-linecap="round"/>
+                    <ellipse cx="134" cy="88" rx="7" ry="3.5" transform="rotate(35 134 88)" fill="#047857"/>
+                    <ellipse cx="140" cy="70" rx="7.5" ry="3.5" transform="rotate(15 140 70)" fill="#F59E0B"/>
+                    <ellipse cx="138" cy="51" rx="7.5" ry="3.5" transform="rotate(-10 138 51)" fill="#047857"/>
+                    <ellipse cx="130" cy="33" rx="7" ry="3.5" transform="rotate(-32 130 33)" fill="#F59E0B"/>
+                    <ellipse cx="118" cy="20" rx="6.5" ry="3.2" transform="rotate(-50 118 20)" fill="#047857"/>
+
+                    <!-- Medallón Central Dorado -->
+                    <circle cx="80" cy="60" r="44" fill="#FEF08A" stroke="#064E3B" stroke-width="3"/>
+                    <circle cx="80" cy="60" r="38" fill="#FFFDF2" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4 2"/>
+                    
+                    <!-- Kanji Karate-Do en Verde Esmeralda -->
+                    <path d="M80 34V41M63 42H97M63 42V48M97 42V48M68 52H92M80 52V64M65 65H95M68 73H92M80 65V82M63 82H97" stroke="#064E3B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <!-- Cinta Negra 2do Dan cruzando la base del emblema -->
+                    <rect x="46" y="96" width="68" height="14" rx="4" fill="#18181B" stroke="#FACC15" stroke-width="1.5"/>
+                    <!-- Dos barras doradas de 2do Dan -->
+                    <rect x="95" y="97.5" width="4" height="11" fill="#FACC15"/>
+                    <rect x="102" y="97.5" width="4" height="11" fill="#FACC15"/>
+                </svg>
+            </div>
+
+            <!-- Distintivo Superior Amarillo Dorado -->
+            <div class="inline-flex items-center gap-2.5 px-5 py-1.5 rounded-full bg-gold-vibrant text-forest-dark shadow-md border-2 border-forest mb-5">
+                <span class="w-2 h-2 rounded-full bg-forest"></span>
+                <span class="font-cinzel text-xs sm:text-sm tracking-[0.24em] uppercase font-extrabold">Invitación Especial de Honor</span>
+                <span class="w-2 h-2 rounded-full bg-forest"></span>
+            </div>
+
+            <!-- Título Principal -->
+            <h1 class="font-cinzel text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-wide leading-tight mb-3 text-emerald-royal">
+                Ceremonia de Promoción
+            </h1>
+            <p class="font-cinzel text-xl sm:text-3xl md:text-4xl font-extrabold text-gold-metallic tracking-wider mb-5">
+                a Cinta Negra 2do Dan
+            </p>
+
+            <!-- Separador ornamental con 2 barras doradas -->
+            <div class="flex items-center justify-center gap-3 my-5">
+                <div class="h-[2.5px] w-16 sm:w-28 bg-gradient-to-r from-transparent via-sun-gold to-forest"></div>
+                <div class="flex items-center gap-1.5 bg-belt px-2.5 py-1 rounded-md border-2 border-sun-bright">
+                    <span class="w-1.5 h-4 bg-sun-bright rounded-xs"></span>
+                    <span class="w-1.5 h-4 bg-sun-bright rounded-xs"></span>
+                </div>
+                <div class="h-[2.5px] w-16 sm:w-28 bg-gradient-to-l from-transparent via-sun-gold to-forest"></div>
+            </div>
+
+            <!-- Protagonista -->
+            <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.28em] text-forest/80 mb-1">En honor a la trayectoria marcial de</p>
+            <h2 class="font-cinzel text-xl sm:text-3xl font-extrabold text-forest-dark tracking-wide mb-1">
+                Josué David Martínez Aragón
+            </h2>
+            <p class="font-lora italic font-bold text-amber-700 text-base sm:text-lg mb-8">“David Martínez”</p>
+
+            <!-- Tarjeta Destinataria de Honor: Licda. Mara Marroquín -->
+            <div class="max-w-xl mx-auto bg-gradient-to-b from-white to-sun-soft border-2 border-sun-gold rounded-3xl p-6 sm:p-8 shadow-[0_18px_45px_rgba(234,179,8,0.22)] relative overflow-hidden">
+                <!-- Banda superior amarillo vibrante y verde esmeralda -->
+                <div class="absolute top-0 left-0 right-0 h-2.5 bg-gradient-to-r from-sun-bright via-forest to-sun-bright"></div>
+                
+                <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.26em] text-forest-dark bg-sun-bright px-4 py-1 rounded-full border border-forest/30 mb-3 shadow-xs">
+                    Invitada Especial de Honor
+                </span>
+                <p class="font-cinzel text-2xl sm:text-3xl md:text-4xl font-extrabold text-forest-dark tracking-wide">
+                    Licda. Mara Marroquín
+                </p>
+                <p class="mt-3 text-sm sm:text-base text-forest/90 font-lora italic leading-relaxed">
+                    Con profundo respeto, admiración y eterna gratitud por haber sembrado la semilla deportiva que hoy florece en el tatami.
+                </p>
+            </div>
+
+            <!-- Botón de desplazamiento -->
+            <div class="no-print mt-9">
+                <a href="#gratitud" class="inline-flex flex-col items-center text-forest hover:text-amber-700 transition">
+                    <span class="text-[11px] font-extrabold uppercase tracking-[0.25em] mb-1">Leer Mensaje</span>
+                    <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Separador visual estilo Cinta Verde, Amarilla y Cinturón Negro 2do Dan -->
+    <div class="martial-ribbon-divider" aria-hidden="true">
+        <div class="black-belt-center">
+            <div class="dan-stripe"></div>
+            <div class="dan-stripe"></div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         2. CARTA DE GRATITUD DIRIGIDA A LA LICDA. MARA MARROQUÍN
+    ====================================================================== -->
+    <section id="gratitud" class="py-20 sm:py-28 px-4 relative bg-gradient-to-b from-ivory via-sun-soft to-cream/60">
+        <div class="max-w-3xl mx-auto reveal">
+            <div class="bg-white border-2 border-sun-gold rounded-3xl p-7 sm:p-12 md:p-14 shadow-[0_20px_50px_rgba(245,158,11,0.16)] relative overflow-hidden">
+                <!-- Esquina decorativa amarillo oro y verde esmeralda -->
+                <div class="absolute top-0 right-0 w-36 h-36 bg-gradient-to-bl from-sun-bright/45 via-sun-light/40 to-transparent rounded-bl-full pointer-events-none"></div>
+
+                <!-- Encabezado de la Carta -->
+                <div class="flex items-center justify-between border-b-2 border-sun/40 pb-5 mb-8 relative">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-amber-700 block">Amatitlán · Villa Nueva</span>
+                        <h3 class="font-cinzel text-xl sm:text-2xl font-extrabold text-forest-dark mt-1">Palabras de Gratitud</h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-gold-vibrant text-forest-dark border-2 border-forest flex items-center justify-center font-cinzel font-extrabold text-lg shadow-sm">
+                        道
+                    </div>
+                </div>
+
+                <!-- Cuerpo de la Carta -->
+                <div class="font-lora text-slate-800 text-base sm:text-lg leading-relaxed space-y-5">
+                    <p class="font-bold text-forest-dark text-lg sm:text-xl">
+                        Estimada Licda. Mara Marroquín:
+                    </p>
+                    <p>
+                        En el camino de las artes marciales aprendemos que cada paso firme sobre el tatami lleva la huella de quienes tuvieron la visión y la generosidad de abrir puertas para la juventud.
+                    </p>
+                    <p>
+                        Hoy, al encontrarme a las puertas de presentar mi examen de promoción para alcanzar el grado de <strong class="text-forest-dark font-bold bg-sun-light px-2 py-0.5 rounded border border-sun/50">Cinta Negra 2do Dan</strong>, mi memoria y mi gratitud regresan al lugar donde comenzó mi formación: las <strong class="text-forest-dark font-bold">Escuelas Municipales de Karate en Amatitlán</strong>, aquel valioso proyecto que usted fundó e impulsó durante el período <strong class="text-amber-800 font-bold">2016–2020</strong>.
+                    </p>
+                    <p>
+                        Aquel programa no solo me brindó un uniforme amarillo y verde con el cual entrenar; me regaló disciplina, carácter, perseverancia y un propósito de vida. Esa semilla que usted sembró transformó mi historia y hoy rinde un nuevo fruto.
+                    </p>
+                    <p>
+                        Por ello, como muestra de profundo agradecimiento y respeto, sería para mí un inmenso honor contar con su distinguida presencia en esta ceremonia, para que pueda ver de cerca el fruto de aquel proyecto que usted hizo realidad.
+                    </p>
+                </div>
+
+                <!-- Firma -->
+                <div class="mt-10 pt-6 border-t-2 border-sun/40 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div>
+                        <p class="font-lora italic text-slate-600 text-sm">Con profunda admiración y sincero aprecio,</p>
+                        <p class="font-cinzel text-lg sm:text-xl font-extrabold text-forest-dark mt-1">Josué David Martínez Aragón</p>
+                        <p class="text-xs font-bold uppercase tracking-[0.18em] text-amber-700 mt-0.5">Aspirante a Cinta Negra 2do Dan · Kenpo Karate</p>
+                    </div>
+                    <div class="inline-flex items-center gap-2 text-xs font-extrabold text-forest-dark bg-sun-light px-4 py-2 rounded-xl border border-sun self-start sm:self-auto">
+                        <span>Honor</span>
+                        <span class="text-forest">•</span>
+                        <span>Disciplina</span>
+                        <span class="text-forest">•</span>
+                        <span>Gratitud</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. LÍNEA DEL TIEMPO VISUAL EN AMARILLO DORADO Y VERDE (foto1.jpg - foto4.jpg)
+    ====================================================================== -->
+    <section id="historia" class="py-20 sm:py-28 px-4 bg-gradient-to-b from-cream/90 via-sun-soft to-ivory border-y-2 border-sun-gold/50">
+        <div class="max-w-5xl mx-auto">
+            <!-- Encabezado de Sección -->
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="inline-block text-xs font-extrabold uppercase tracking-[0.28em] text-forest-dark bg-sun-bright px-4 py-1 rounded-full border border-forest/30 mb-3 shadow-xs">
+                    Evolución Marcial
+                </span>
+                <h3 class="font-cinzel text-2xl sm:text-4xl font-extrabold text-forest-dark mt-1 mb-4">
+                    El Fruto de un Proyecto:<br>
+                    <span class="text-gold-metallic">Del Tatami Municipal al 2do Dan</span>
+                </h3>
+                <p class="text-sm sm:text-base text-slate-700 font-lora italic">
+                    Un recorrido fotográfico por las etapas que forjaron este camino. Haz clic en cada fotografía para ampliarla.
+                </p>
+            </div>
+
+            <!-- Contenedor de Línea del Tiempo -->
+            <div class="relative">
+                <!-- Línea vertical central (Desktop) / izquierda (Móvil) -->
+                <div class="absolute left-5 md:left-1/2 top-0 bottom-0 w-1.5 bg-gradient-to-b from-sun-bright via-sun-gold to-forest transform md:-translate-x-1/2 rounded-full"></div>
+
+                <div class="space-y-12 sm:space-y-16">
+
+                    <!-- ETAPA 1: foto1.jpg -->
+                    <article class="relative flex flex-col md:flex-row items-center reveal">
+                        <!-- Punto numerado -->
+                        <div class="absolute left-5 md:left-1/2 w-11 h-11 rounded-full bg-sun-bright border-4 border-forest flex items-center justify-center transform -translate-x-1/2 z-10 shadow-md">
+                            <span class="font-cinzel text-xs font-extrabold text-forest-dark">01</span>
+                        </div>
+
+                        <!-- Texto -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-0 md:pr-12 mb-4 md:mb-0 md:text-right">
+                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.2em] px-3 py-1 rounded-full bg-sun-bright/60 text-forest-dark border border-sun-gold mb-2">
+                                Etapa I · El Inicio en Amatitlán
+                            </span>
+                            <h4 class="font-cinzel text-xl sm:text-2xl font-extrabold text-forest-dark">
+                                Los Primeros Pasos (Cinta Amarilla)
+                            </h4>
+                            <p class="mt-2 text-sm sm:text-base text-slate-700 leading-relaxed font-lora">
+                                David en sus primeros entrenamientos junto al equipo, portando con orgullo el uniforme amarillo y verde de las Escuelas Municipales de Karate fundadas en Amatitlán.
+                            </p>
+                        </div>
+
+                        <!-- Imagen 1: foto1.jpg -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-12">
+                            <div onclick="openLightbox('foto1.jpg', '01. Los Primeros Pasos (Cinta Amarilla)', 'David en sus inicios con el equipo en uniforme amarillo y verde de las Escuelas Municipales de Karate de Amatitlán.')"
+                                 class="group cursor-pointer rounded-2xl overflow-hidden bg-white border-2 border-sun-gold hover:border-forest transition-all duration-500 shadow-lg hover:shadow-xl">
+                                <div class="relative aspect-[4/3] overflow-hidden bg-cream">
+                                    <img src="foto1.jpg" 
+                                         alt="01. Los Primeros Pasos - Cinta Amarilla en Escuelas Municipales" 
+                                         onerror="this.src='https://placehold.co/800x600/FACC15/064E3B?text=foto1.jpg+-+Cinta+Amarilla'"
+                                         class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                                    <span class="no-print absolute bottom-3 right-3 bg-sun-bright/95 backdrop-blur-sm text-forest-dark text-xs font-bold px-3 py-1.5 rounded-full border border-forest/40 flex items-center gap-1.5 shadow">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                                        Ampliar
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ETAPA 2: foto2.jpg -->
+                    <article class="relative flex flex-col md:flex-row-reverse items-center reveal">
+                        <!-- Punto numerado -->
+                        <div class="absolute left-5 md:left-1/2 w-11 h-11 rounded-full bg-forest border-4 border-sun-bright flex items-center justify-center transform -translate-x-1/2 z-10 shadow-md">
+                            <span class="font-cinzel text-xs font-extrabold text-sun-bright">02</span>
+                        </div>
+
+                        <!-- Texto -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-12 mb-4 md:mb-0 text-left">
+                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.2em] px-3 py-1 rounded-full bg-sun-light text-amber-900 border border-sun-gold mb-2">
+                                Etapa II · Constancia y Entrega
+                            </span>
+                            <h4 class="font-cinzel text-xl sm:text-2xl font-extrabold text-forest-dark">
+                                Disciplina y Perseverancia (Cinta Morada)
+                            </h4>
+                            <p class="mt-2 text-sm sm:text-base text-slate-700 leading-relaxed font-lora">
+                                Avanzando de grado frente al estandarte deportivo municipal. Con el uniforme amarillo y verde, cada práctica consolidaba la técnica, el respeto y el espíritu de superación.
+                            </p>
+                        </div>
+
+                        <!-- Imagen 2: foto2.jpg -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-0 md:pr-12">
+                            <div onclick="openLightbox('foto2.jpg', '02. Disciplina y Perseverancia (Cinta Morada)', 'David entrenando y avanzando de grado frente al estandarte deportivo municipal de Amatitlán.')"
+                                 class="group cursor-pointer rounded-2xl overflow-hidden bg-white border-2 border-sun-gold hover:border-forest transition-all duration-500 shadow-lg hover:shadow-xl">
+                                <div class="relative aspect-[4/3] overflow-hidden bg-cream">
+                                    <img src="foto2.jpg" 
+                                         alt="02. Disciplina y Perseverancia - Cinta Morada" 
+                                         onerror="this.src='https://placehold.co/800x600/FACC15/064E3B?text=foto2.jpg+-+Cinta+Morada'"
+                                         class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                                    <span class="no-print absolute bottom-3 right-3 bg-sun-bright/95 backdrop-blur-sm text-forest-dark text-xs font-bold px-3 py-1.5 rounded-full border border-forest/40 flex items-center gap-1.5 shadow">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                                        Ampliar
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ETAPA 3: foto3.jpg -->
+                    <article class="relative flex flex-col md:flex-row items-center reveal">
+                        <!-- Punto numerado -->
+                        <div class="absolute left-5 md:left-1/2 w-11 h-11 rounded-full bg-sun-bright border-4 border-forest flex items-center justify-center transform -translate-x-1/2 z-10 shadow-md">
+                            <span class="font-cinzel text-xs font-extrabold text-forest-dark">03</span>
+                        </div>
+
+                        <!-- Texto -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-0 md:pr-12 mb-4 md:mb-0 md:text-right">
+                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.2em] px-3 py-1 rounded-full bg-sun-bright/60 text-forest-dark border border-sun-gold mb-2">
+                                Etapa III · Primer Grado Dan
+                            </span>
+                            <h4 class="font-cinzel text-xl sm:text-2xl font-extrabold text-forest-dark">
+                                El Primer Gran Triunfo (Cinta Negra 1er Dan)
+                            </h4>
+                            <p class="mt-2 text-sm sm:text-base text-slate-700 leading-relaxed font-lora">
+                                Años de dedicación rindieron fruto al recibir el certificado oficial de 1° Dan en Kenpo Karate y portar por primera vez la Cinta Negra, honrando siempre sus raíces.
+                            </p>
+                        </div>
+
+                        <!-- Imagen 3: foto3.jpg -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-12">
+                            <div onclick="openLightbox('foto3.jpg', '03. El Primer Gran Triunfo (Cinta Negra 1er Dan)', 'David sosteniendo su certificado oficial de 1° Dan en Kenpo Karate y su Cinta Negra.')"
+                                 class="group cursor-pointer rounded-2xl overflow-hidden bg-white border-2 border-sun-gold hover:border-forest transition-all duration-500 shadow-lg hover:shadow-xl">
+                                <div class="relative aspect-[4/3] overflow-hidden bg-cream">
+                                    <img src="foto3.jpg" 
+                                         alt="03. El Primer Gran Triunfo - Cinta Negra 1er Dan" 
+                                         onerror="this.src='https://placehold.co/800x600/FACC15/064E3B?text=foto3.jpg+-+Cinta+Negra+1er+Dan'"
+                                         class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                                    <span class="no-print absolute bottom-3 right-3 bg-sun-bright/95 backdrop-blur-sm text-forest-dark text-xs font-bold px-3 py-1.5 rounded-full border border-forest/40 flex items-center gap-1.5 shadow">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                                        Ampliar
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ETAPA 4: foto4.jpg -->
+                    <article class="relative flex flex-col md:flex-row-reverse items-center reveal">
+                        <!-- Punto numerado destacado -->
+                        <div class="absolute left-5 md:left-1/2 w-12 h-12 rounded-full bg-belt border-4 border-sun-bright flex items-center justify-center transform -translate-x-1/2 z-10 shadow-lg">
+                            <span class="font-cinzel text-xs font-extrabold text-sun-bright">04</span>
+                        </div>
+
+                        <!-- Texto -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-12 mb-4 md:mb-0 text-left">
+                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-[0.2em] px-3 py-1 rounded-full bg-forest text-sun-bright border border-sun-bright mb-2">
+                                Etapa IV · Meta Actual
+                            </span>
+                            <h4 class="font-cinzel text-xl sm:text-2xl font-extrabold text-emerald-royal">
+                                Camino al 2do Dan (Actualidad)
+                            </h4>
+                            <p class="mt-2 text-sm sm:text-base text-slate-700 leading-relaxed font-lora">
+                                Con karategui blanco, cinta negra y medallas conquistadas, David se prepara para dar el siguiente paso en su carrera marcial: su promoción a <strong class="text-forest-dark font-bold bg-sun-light px-1.5 rounded">Cinta Negra 2do Dan</strong>.
+                            </p>
+                        </div>
+
+                        <!-- Imagen 4: foto4.jpg -->
+                        <div class="w-full md:w-1/2 pl-14 md:pl-0 md:pr-12">
+                            <div onclick="openLightbox('foto4.jpg', '04. Camino al 2do Dan (Actualidad)', 'David con karategui blanco, cinta negra y medallas obtenidas, listo para su promoción a 2do Dan.')"
+                                 class="group cursor-pointer rounded-2xl overflow-hidden bg-white border-2 border-sun-gold hover:border-forest transition-all duration-500 shadow-xl">
+                                <div class="relative aspect-[4/3] overflow-hidden bg-cream">
+                                    <img src="foto4.jpg" 
+                                         alt="04. Camino al 2do Dan - Actualidad" 
+                                         onerror="this.src='https://placehold.co/800x600/FACC15/064E3B?text=foto4.jpg+-+Camino+al+2do+Dan'"
+                                         class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                                    <span class="no-print absolute bottom-3 right-3 bg-sun-bright/95 backdrop-blur-sm text-forest-dark text-xs font-bold px-3 py-1.5 rounded-full border border-forest/40 flex items-center gap-1.5 shadow">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                                        Ampliar
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. DETALLES DE LA CEREMONIA
+    ====================================================================== -->
+    <section id="detalles" class="py-20 sm:py-28 px-4 relative bg-ivory">
+        <div class="max-w-4xl mx-auto reveal">
+            <div class="text-center mb-12">
+                <span class="text-xs font-extrabold uppercase tracking-[0.28em] text-amber-700">Coordenadas del Evento</span>
+                <h3 class="font-cinzel text-2xl sm:text-4xl font-extrabold text-forest-dark mt-2">Detalles de la Ceremonia</h3>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                <!-- Fecha -->
+                <div class="bg-gradient-to-br from-white to-sun-soft border-2 border-sun-gold/70 rounded-2xl p-6 sm:p-7 flex items-start gap-4 hover:border-forest transition shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-sun-bright text-forest-dark border border-forest/25 flex items-center justify-center shrink-0 shadow">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-700">Fecha</p>
+                        <p class="font-cinzel text-lg sm:text-xl font-extrabold text-forest-dark mt-1">Domingo 13 de Diciembre</p>
+                        <p class="text-sm text-slate-600 mt-0.5">Año 2026</p>
+                    </div>
+                </div>
+
+                <!-- Lugar -->
+                <div class="bg-gradient-to-br from-white to-sun-soft border-2 border-sun-gold/70 rounded-2xl p-6 sm:p-7 flex items-start gap-4 hover:border-forest transition shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-sun-bright text-forest-dark border border-forest/25 flex items-center justify-center shrink-0 shadow">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-700">Lugar</p>
+                        <p class="font-cinzel text-lg sm:text-xl font-extrabold text-forest-dark mt-1">Granja Los Laureles</p>
+                        <p class="text-sm text-slate-600 mt-0.5">Villa Nueva, Guatemala</p>
+                    </div>
+                </div>
+
+                <!-- Hora -->
+                <div class="bg-gradient-to-br from-white to-sun-soft border-2 border-sun-gold/70 rounded-2xl p-6 sm:p-7 flex items-start gap-4 hover:border-forest transition shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-sun-bright text-forest-dark border border-forest/25 flex items-center justify-center shrink-0 shadow">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-700">Hora</p>
+                        <p class="font-cinzel text-lg sm:text-xl font-extrabold text-forest-dark mt-1">Por Confirmar</p>
+                        <p class="text-sm text-slate-600 mt-0.5">Se confirmará oportunamente a su contacto</p>
+                    </div>
+                </div>
+
+                <!-- Grado a Obtener (Tarjeta Dorada Brillante) -->
+                <div class="bg-gold-vibrant text-forest-dark border-2 border-forest rounded-2xl p-6 sm:p-7 flex items-start gap-4 shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-forest text-sun-bright flex items-center justify-center shrink-0 shadow">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-forest">Grado a Obtener</p>
+                        <p class="font-cinzel text-lg sm:text-xl font-extrabold text-forest-dark mt-1">Cinta Negra 2do Dan</p>
+                        <p class="text-sm font-semibold text-forest-dark/90 mt-0.5">Ceremonia Oficial de Promoción</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. CONFIRMACIÓN DE ASISTENCIA (RSVP) Y CONTACTO DIRECTO
+    ====================================================================== -->
+    <section id="confirmar" class="py-20 sm:py-24 px-4 bg-gradient-to-b from-ivory to-cream border-t-2 border-sun-gold/50">
+        <div class="max-w-3xl mx-auto reveal">
+            <div class="bg-white border-2 border-sun-gold rounded-3xl p-7 sm:p-11 shadow-[0_22px_55px_rgba(234,179,8,0.2)] relative overflow-hidden">
+                <!-- Barra decorativa superior -->
+                <div class="absolute top-0 left-0 right-0 h-2.5 bg-gradient-to-r from-sun-bright via-forest to-sun-bright"></div>
+
+                <div class="text-center mb-8">
+                    <span class="inline-block text-xs font-extrabold uppercase tracking-[0.25em] text-forest-dark bg-sun-bright px-4 py-1 rounded-full border border-forest/30">
+                        Confirmación de Asistencia
+                    </span>
+                    <h3 class="font-cinzel text-2xl sm:text-3xl font-extrabold text-forest-dark mt-3">
+                        Contacto Directo con David Martínez
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-700 font-lora mt-2 max-w-xl mx-auto">
+                        Para confirmar su valiosa asistencia o coordinar el horario de la ceremonia, puede comunicarse directamente por teléfono, WhatsApp o correo electrónico:
+                    </p>
+                </div>
+
+                <!-- Tarjetas de Contacto Directo -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                    <!-- Teléfono / WhatsApp -->
+                    <div class="bg-sun-soft border-2 border-sun-gold/60 rounded-2xl p-5 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-amber-800 block mb-1">Teléfono y WhatsApp</span>
+                            <a href="tel:+50242548473" class="font-cinzel text-2xl font-extrabold text-forest-dark hover:text-amber-700 transition">
+                                4254-8473
+                            </a>
+                        </div>
+                        <div class="no-print mt-4 flex gap-2">
+                            <a href="https://wa.me/50242548473?text=Hola%20David%2C%20de%20parte%20de%20la%20Licda.%20Mara%20Marroqu%C3%ADn%2C%20confirmamos%20la%20recepci%C3%B3n%20de%20la%20invitaci%C3%B3n%20para%20la%20Ceremonia%20de%20Cinta%20Negra%202do%20Dan." 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="flex-1 inline-flex items-center justify-center gap-2 bg-forest hover:bg-forest-medium text-sun-bright text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition shadow">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                Confirmar por WhatsApp
+                            </a>
+                            <a href="tel:+50242548473" title="Llamar por teléfono" class="inline-flex items-center justify-center bg-sun-bright hover:bg-sun-gold text-forest-dark border border-forest/25 p-2.5 rounded-xl transition">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Correo Electrónico -->
+                    <div class="bg-sun-soft border-2 border-sun-gold/60 rounded-2xl p-5 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-amber-800 block mb-1">Correo Electrónico</span>
+                            <a href="mailto:dm452002@gmail.com" class="font-sans text-base sm:text-lg font-extrabold text-forest-dark hover:text-amber-700 transition break-all">
+                                dm452002@gmail.com
+                            </a>
+                        </div>
+                        <div class="no-print mt-4 flex gap-2">
+                            <a href="mailto:dm452002@gmail.com?subject=Confirmaci%C3%B3n%20de%20Asistencia%20-%20Licda.%20Mara%20Marroqu%C3%ADn&body=Estimado%20David%2C%20de%20parte%20de%20la%20Licda.%20Mara%20Marroqu%C3%ADn%2C%20confirmamos%20la%20recepci%C3%B3n%20de%20la%20invitaci%C3%B3n%20para%20la%20Ceremonia%20de%20Promoci%C3%B3n%20a%20Cinta%20Negra%202do%20Dan%20el%2013%20de%20diciembre." 
+                               class="flex-1 inline-flex items-center justify-center gap-2 bg-sun-bright hover:bg-sun-gold text-forest-dark border border-forest/25 font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition shadow-sm">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                Enviar Correo
+                            </a>
+                            <button onclick="copyEmail()" title="Copiar correo electrónico" class="inline-flex items-center justify-center bg-white hover:bg-forest hover:text-sun-bright text-forest border border-forest/25 p-2.5 rounded-xl transition">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Redactar respuesta rápida -->
+                <div class="no-print border-t border-sun/40 pt-7">
+                    <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-forest mb-4 text-center">Redactar respuesta rápida</p>
+                    <form id="rsvpForm" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="guestName" class="block text-xs font-bold text-slate-700 mb-1.5">Nombre de quien confirma</label>
+                                <input type="text" id="guestName" value="Licda. Mara Marroquín" 
+                                       class="w-full bg-sun-soft border border-sun-gold/60 focus:border-forest rounded-xl px-4 py-2.5 text-sm text-slate-900 font-semibold outline-none transition">
+                            </div>
+                            <div>
+                                <label for="attendanceStatus" class="block text-xs font-bold text-slate-700 mb-1.5">Respuesta</label>
+                                <select id="attendanceStatus" 
+                                        class="w-full bg-sun-soft border border-sun-gold/60 focus:border-forest rounded-xl px-4 py-2.5 text-sm text-slate-900 font-semibold outline-none transition">
+                                    <option value="Confirmo con mucho gusto mi asistencia">Confirmo con mucho gusto mi asistencia</option>
+                                    <option value="Quedo atenta a la confirmación de la hora">Quedo atenta a la confirmación de la hora</option>
+                                    <option value="Agradezco la invitación (enviar mensaje personalizado)">Enviar mensaje personalizado</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="customNote" class="block text-xs font-bold text-slate-700 mb-1.5">Mensaje adicional (opcional)</label>
+                            <textarea id="customNote" rows="2" placeholder="Escribe un saludo o indicación para David..." 
+                                      class="w-full bg-sun-soft border border-sun-gold/60 focus:border-forest rounded-xl px-4 py-2.5 text-sm text-slate-900 outline-none transition"></textarea>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                            <button type="button" onclick="sendCustomWhatsApp()" 
+                                    class="flex-1 bg-forest hover:bg-forest-medium text-sun-bright font-bold text-xs sm:text-sm uppercase tracking-wider py-3 px-5 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+                                Enviar Respuesta por WhatsApp
+                            </button>
+                            <button type="button" onclick="sendCustomEmail()" 
+                                    class="flex-1 bg-sun-bright hover:bg-sun-gold text-forest-dark border border-forest/25 font-bold text-xs sm:text-sm uppercase tracking-wider py-3 px-5 rounded-xl transition shadow-sm flex items-center justify-center gap-2">
+                                Enviar Respuesta por Correo
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página en Amarillo Dorado Vibrante -->
+    <footer class="py-10 px-4 text-center bg-gold-vibrant text-forest-dark border-t-4 border-forest">
+        <p class="font-cinzel text-sm sm:text-base font-extrabold tracking-[0.2em] text-forest-dark">JOSUÉ DAVID MARTÍNEZ ARAGÓN</p>
+        <p class="text-xs font-semibold text-forest-dark/90 mt-1">Ceremonia de Promoción a Cinta Negra 2do Dan · Domingo 13 de Diciembre de 2026</p>
+    </footer>
+
+    <!-- =====================================================================
+         MODAL LIGHTBOX PARA AMPLIAR FOTOGRAFÍAS
+    ====================================================================== -->
+    <div id="lightboxModal" class="no-print fixed inset-0 z-50 hidden bg-forest-dark/90 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox(event)">
+        <div class="max-w-3xl w-full bg-white border-2 border-sun rounded-2xl overflow-hidden shadow-2xl relative" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-forest text-sun-bright hover:bg-sun-bright hover:text-forest-dark font-bold flex items-center justify-center transition shadow" aria-label="Cerrar imagen">
+                ✕
+            </button>
+            <div class="bg-slate-950 flex items-center justify-center max-h-[72vh] overflow-hidden">
+                <img id="lightboxImg" src="" alt="Vista ampliada" class="max-h-[72vh] w-auto object-contain">
+            </div>
+            <div class="p-5 sm:p-6 border-t-2 border-sun/40 bg-ivory">
+                <h4 id="lightboxTitle" class="font-cinzel text-lg sm:text-xl font-bold text-forest-dark"></h4>
+                <p id="lightboxDesc" class="font-lora text-sm sm:text-base text-slate-700 mt-1"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificación Toast (Sin alert()) -->
+    <div id="toast" class="no-print fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-forest text-white border-2 border-sun-bright px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm font-medium">
+        <span class="w-2.5 h-2.5 rounded-full bg-sun-bright"></span>
+        <span id="toastMessage">Acción completada</span>
+    </div>
+
+    <!-- Scripts de Interactividad -->
+    <script>
+        // 1. Animación suave al hacer scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            reveals.forEach(el => observer.observe(el));
+        });
+
+        // 2. Funciones del Visor de Imágenes (Lightbox)
+        function openLightbox(src, title, desc) {
+            const modal = document.getElementById('lightboxModal');
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('lightboxTitle').textContent = title;
+            document.getElementById('lightboxDesc').textContent = desc;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // 3. Sistema de notificación visual (Toast)
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3200);
+        }
+
+        // 4. Copiar correo electrónico usando execCommand
+        function copyEmail() {
+            const email = 'dm452002@gmail.com';
+            const tempInput = document.createElement('input');
+            tempInput.value = email;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Correo copiado: dm452002@gmail.com');
+            } catch (err) {
+                showToast('Correo: dm452002@gmail.com');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // 5. Envío personalizado por WhatsApp
+        function sendCustomWhatsApp() {
+            const name = document.getElementById('guestName').value.trim() || 'Licda. Mara Marroquín';
+            const status = document.getElementById('attendanceStatus').value;
+            const note = document.getElementById('customNote').value.trim();
+
+            let message = `Hola David, le saluda *${name}*. Respecto a la invitación para su Ceremonia de Promoción a Cinta Negra 2do Dan (domingo 13 de diciembre): ${status}.`;
+            if (note) {
+                message += ` Nota: ${note}`;
+            }
+
+            const url = `https://wa.me/50242548473?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        // 6. Envío personalizado por Correo Electrónico
+        function sendCustomEmail() {
+            const name = document.getElementById('guestName').value.trim() || 'Licda. Mara Marroquín';
+            const status = document.getElementById('attendanceStatus').value;
+            const note = document.getElementById('customNote').value.trim();
+
+            const subject = `Confirmación Ceremonia Cinta Negra 2do Dan - ${name}`;
+            let body = `Estimado Josué David Martínez,\n\nDe parte de ${name}, le informamos sobre su invitación de honor para el domingo 13 de diciembre en Granja Los Laureles:\n\nEstado: ${status}.\n`;
+            if (note) {
+                body += `\nMensaje adicional:\n${note}\n`;
+            }
+            body += `\nSaludos cordiales.`;
+
+            window.location.href = `mailto:dm452002@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        }
+    </script>
+</body>
+</html>
